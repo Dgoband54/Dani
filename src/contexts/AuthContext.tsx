@@ -1,5 +1,5 @@
 // =============================================================================
-// CONTEXTO DE AUTENTICACIÓN - NINA PWA
+// CONTEXTO DE AUTENTICACIÓN - MONSE PWA
 // =============================================================================
 
 import React, { createContext, useContext, useState, useEffect, useCallback } from 'react';
@@ -10,7 +10,7 @@ import { supabase, getSession, signInWithPassword, signOut } from '@/lib/supabas
 // TIPOS
 // =============================================================================
 
-export type UserRole = 'diego' | 'nina' | null;
+export type UserRole = 'diego' | 'monse' | null;
 
 export interface AuthUser {
   id: string;
@@ -42,8 +42,8 @@ const AuthContext = createContext<AuthContextType | undefined>(undefined);
 // =============================================================================
 
 const ALLOWED_USERS = [
-  { email: 'diego@nina.app', username: 'diego' as UserRole, password: 'diego2024', nombre: 'Diego', isAdmin: true },
-  { email: 'nina@nina.app', username: 'nina' as UserRole, password: 'nina2024', nombre: 'Nina', isAdmin: false },
+  { email: 'diego@monse.app', username: 'diego' as UserRole, password: 'diego2024', nombre: 'Diego', isAdmin: true },
+  { email: 'monse@monse.app', username: 'monse' as UserRole, password: 'monse2024', nombre: 'Monse', isAdmin: false },
 ];
 
 // =============================================================================
@@ -99,8 +99,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         setUser(authUser);
         setSession(newSession);
         
-        // Si es Nina, mostrar animación de bienvenida
-        if (authUser.username === 'nina') {
+        // Si es Monse, mostrar animación de bienvenida
+        if (authUser.username === 'monse') {
           setShowWelcomeAnimation(true);
         }
       } else if (event === 'SIGNED_OUT') {
@@ -162,8 +162,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
           setUser(authUser);
           setSession(mockSession);
           
-          // Si es Nina, mostrar animación de bienvenida
-          if (allowedUser.username === 'nina') {
+          // Si es Monse, mostrar animación de bienvenida
+          if (allowedUser.username === 'monse') {
             setShowWelcomeAnimation(true);
           }
 
@@ -186,8 +186,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         setUser(authUser);
         setSession(data.session);
         
-        // Si es Nina, mostrar animación de bienvenida
-        if (authUser.username === 'nina') {
+        // Si es Monse, mostrar animación de bienvenida
+        if (authUser.username === 'monse') {
           setShowWelcomeAnimation(true);
         }
       }

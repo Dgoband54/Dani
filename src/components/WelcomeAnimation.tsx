@@ -1,6 +1,6 @@
 // =============================================================================
-// ANIMACIÓN DE BIENVENIDA ÉPICA PARA NINA
-// Flores azules bioluminiscentes, efectos de luz, transición suave
+// ANIMACIÓN DE BIENVENIDA ÉPICA PARA MONSE
+// Flores moradas bioluminiscentes, efectos de luz, transición suave
 // =============================================================================
 
 import React, { useEffect, useState } from 'react';
@@ -55,7 +55,7 @@ const WelcomeAnimation: React.FC<WelcomeAnimationProps> = ({ onComplete }) => {
         exit={{ opacity: 0 }}
         transition={{ duration: 1.5, ease: 'easeInOut' }}
       >
-        {/* Fondo con gradiente azul profundo */}
+        {/* Fondo con gradiente morado profundo */}
         <div className="absolute inset-0 bg-gradient-to-br from-midnight-950 via-sapphire-900 to-azure-950" />
 
         {/* Efecto de luz central pulsante */}
@@ -98,7 +98,7 @@ const WelcomeAnimation: React.FC<WelcomeAnimationProps> = ({ onComplete }) => {
                       key={i}
                       className="absolute w-8 h-16 rounded-full"
                       style={{
-                        background: `linear-gradient(180deg, rgba(0,243,255,0.8) 0%, rgba(12,156,240,0.4) 100%)`,
+                        background: `linear-gradient(180deg, rgba(139,92,246,0.85) 0%, rgba(92,33,160,0.4) 100%)`,
                         transformOrigin: 'center bottom',
                         transform: `rotate(${i * 45}deg) translateY(-20px)`,
                         boxShadow: '0 0 20px rgba(0,243,255,0.5), inset 0 0 10px rgba(255,255,255,0.3)',
@@ -112,7 +112,7 @@ const WelcomeAnimation: React.FC<WelcomeAnimationProps> = ({ onComplete }) => {
                   <motion.div
                     className="relative w-6 h-6 rounded-full bg-gradient-to-br from-cyan-300 to-sapphire-400"
                     style={{
-                      boxShadow: '0 0 30px rgba(0,243,255,0.8)',
+                      boxShadow: '0 0 30px rgba(139,92,246,0.8)',
                     }}
                     animate={{
                       scale: [1, 1.2, 1],
@@ -140,7 +140,7 @@ const WelcomeAnimation: React.FC<WelcomeAnimationProps> = ({ onComplete }) => {
               animate={{ rotate: 360 }}
               transition={{ duration: 20, repeat: Infinity, ease: 'linear' }}
             >
-              <Sparkles className="text-cyan-400/50" size={48} />
+              <Sparkles className="text-sapphire-400/50" size={48} />
             </motion.div>
             <motion.div
               className="absolute bottom-1/3 right-1/4"
@@ -160,7 +160,7 @@ const WelcomeAnimation: React.FC<WelcomeAnimationProps> = ({ onComplete }) => {
               Bienvenida
             </motion.p>
 
-            {/* Nombre NINA con efecto de luz */}
+            {/* Nombre MONSE con efecto de luz */}
             <motion.div
               className="relative"
               initial={{ opacity: 0, scale: 0.5 }}
@@ -181,13 +181,13 @@ const WelcomeAnimation: React.FC<WelcomeAnimationProps> = ({ onComplete }) => {
 
               {/* Letras del nombre */}
               <h1 className="relative font-serif text-7xl md:text-9xl font-bold tracking-wider">
-                {'NINA'.split('').map((letter, i) => (
+                {'MONSE'.split('').map((letter, i) => (
                   <motion.span
                     key={i}
                     className="inline-block text-transparent bg-clip-text"
                     style={{
-                      backgroundImage: 'linear-gradient(180deg, #00f3ff 0%, #0c9cf0 50%, #0467a8 100%)',
-                      textShadow: '0 0 40px rgba(0,243,255,0.5)',
+                      backgroundImage: 'linear-gradient(180deg, #c4b5fd 0%, #8b5cf6 50%, #5b21a0 100%)',
+                      textShadow: '0 0 40px rgba(139,92,246,0.5)',
                     }}
                     initial={{ opacity: 0, y: 50 }}
                     animate={{ opacity: 1, y: 0 }}

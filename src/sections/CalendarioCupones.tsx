@@ -437,14 +437,14 @@ const CalendarioCupones: React.FC = () => {
                     <p className="text-cyan-100/70 text-lg mb-8">{selectedCupon.descripcion}</p>
 
                     <div className="space-y-3">
-                      {/* MODIFICADO: Lógica de botón de Guardar para Nina (incluye el mes actual) */}
+                      {/* MODIFICADO: Lógica de botón de Guardar para Monse (incluye el mes actual) */}
                       {(selectedCupon.estado === 'desbloqueado' || (selectedCupon.mes_numero === currentMonth && selectedCupon.estado === 'bloqueado')) && (
                         <button 
                           onClick={() => cambiarEstado(selectedCupon.id, 'guardado')} 
                           disabled={isSubmitting || user?.username?.toLowerCase() === 'diego'} 
                           className={`w-full py-4 rounded-xl font-bold flex justify-center items-center gap-2 ${user?.username?.toLowerCase() === 'diego' ? 'bg-slate-800 text-slate-500 cursor-not-allowed' : 'bg-gradient-to-r from-purple-600 to-cyan-600 text-white shadow-[0_0_15px_rgba(168,85,247,0.4)] hover:scale-105 transition-all'}`}
                         >
-                          {isSubmitting ? <Loader2 className="animate-spin" size={20}/> : <><Wallet size={20}/> {user?.username?.toLowerCase() === 'diego' ? 'Solo Nina puede guardar' : 'Guardar en mi Billetera'}</>}
+                           {isSubmitting ? <Loader2 className="animate-spin" size={20}/> : <><Wallet size={20}/> {user?.username?.toLowerCase() === 'diego' ? 'Solo Monse puede guardar' : 'Guardar en mi Billetera'}</>}
                         </button>
                       )}
 

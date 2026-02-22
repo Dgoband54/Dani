@@ -1,5 +1,5 @@
 // =============================================================================
-// FOOTER PERSONALIZADO - Nina PWA
+// FOOTER PERSONALIZADO - Monse PWA
 // =============================================================================
 
 import React from 'react';
@@ -82,7 +82,7 @@ const FooterNina: React.FC = () => {
           className="text-white/30 text-sm"
         >
           <p>© {currentYear} - Un Espacio Para Nosotros</p>
-          <p className="mt-1">Hecho con 🖤 para Nina</p>
+          <p className="mt-1">Hecho con 🖤 para Monse</p>
         </motion.div>
       </div>
 

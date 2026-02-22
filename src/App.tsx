@@ -1,5 +1,5 @@
 // =============================================================================
-// APP PRINCIPAL - Nina PWA
+// APP PRINCIPAL - Monse PWA
 // =============================================================================
 
 import { useState, useEffect, useCallback } from 'react';
@@ -26,7 +26,7 @@ function AppContent() {
   const [isReady, setIsReady] = useState(false);
   
   // ===========================================================================
-  // NUEVO: Estado para controlar si vemos el panel o la página de Nina
+  // NUEVO: Estado para controlar si vemos el panel o la página de Monse
   // ===========================================================================
   const [showAdminPanel, setShowAdminPanel] = useState(false);
 
@@ -79,7 +79,7 @@ function AppContent() {
           onClick={() => setShowAdminPanel(!showAdminPanel)}
           className="fixed bottom-6 right-6 z-50 flex items-center gap-2 bg-gradient-to-r from-cyan-600 to-blue-700 hover:from-cyan-500 hover:to-blue-600 text-white px-5 py-3 rounded-full shadow-[0_0_20px_rgba(6,182,212,0.6)] transition-all transform hover:scale-105"
         >
-          {showAdminPanel ? '👁️ Ver página como Nina' : '⚙️ Abrir Panel de Control'}
+          {showAdminPanel ? '👁️ Ver página como Monse' : '⚙️ Abrir Panel de Control'}
         </button>
       )}
 
@@ -97,9 +97,9 @@ function AppContent() {
         </motion.div>
       ) : (
         <>
-          {/* Animación de bienvenida para Nina */}
+          {/* Animación de bienvenida para Monse */}
           <AnimatePresence>
-            {showWelcomeAnimation && user?.username === 'nina' && (
+            {showWelcomeAnimation && user?.username === 'monse' && (
               <WelcomeAnimation onComplete={handleWelcomeComplete} />
             )}
           </AnimatePresence>

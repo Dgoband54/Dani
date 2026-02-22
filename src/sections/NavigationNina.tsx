@@ -1,5 +1,5 @@
 // =============================================================================
-// NAVEGACIÓN PERSONALIZADA - Para la PWA de Nina
+// NAVEGACIÓN PERSONALIZADA - Para la PWA de Monse
 // =============================================================================
 
 import React, { useState, useEffect } from 'react';
@@ -69,7 +69,7 @@ const NavigationNina: React.FC = () => {
               </div>
               <div className="hidden sm:block">
                 <span className="font-script text-2xl text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 to-sapphire-300">
-                  Nina
+                  Monse
                 </span>
               </div>
             </motion.a>

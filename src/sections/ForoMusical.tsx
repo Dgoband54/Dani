@@ -138,7 +138,7 @@ const ForoMusical: React.FC = () => {
             titulo: 'All of Me',
             artista: 'John Legend',
             link_spotify: 'https://open.spotify.com/track/3U4isOIWM3VvDubwSI3y7a',
-            mensaje: 'Todas mis partes te pertenecen, Nina.',
+            mensaje: 'Todas mis partes te pertenecen, Monse.',
             fecha_dedicacion: '2024-01-20',
             dedicado_por: 'Diego',
             embed_type: 'spotify',
@@ -207,7 +207,7 @@ const ForoMusical: React.FC = () => {
           >
             <Music className="text-cyan-400" size={18} />
             <span className="text-cyan-300 text-sm font-medium tracking-wide">
-              Como suena Nina para mi
+              Como suena Monse para mi
             </span>
           </motion.div>
 

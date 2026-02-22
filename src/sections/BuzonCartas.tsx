@@ -1,5 +1,5 @@
 // =============================================================================
-// BUZÓN DE CARTAS DUAL - Cartas largas de Diego + Notas rápidas de Nina
+// BUZÓN DE CARTAS DUAL - Cartas largas de Diego + Notas rápidas de Monse
 // =============================================================================
 
 import React, { useEffect, useState } from 'react';
@@ -56,7 +56,7 @@ const BuzonCartas: React.FC = () => {
             id: '1',
             tipo: 'carta',
             titulo: 'Mi Primera Carta Para Ti',
-            contenido: 'Querida Nina,\n\nDesde el momento en que te conocí, supe que eras especial. Tu sonrisa ilumina mis días y tu risa es la melodía más hermosa que he escuchado. Quiero que sepas que cada día a tu lado es un regalo que valoro infinitamente.\n\nCon todo mi amor,\nDiego',
+            contenido: 'Querida Monse,\n\nDesde el momento en que te conocí, supe que eras especial. Tu sonrisa ilumina mis días y tu risa es la melodía más hermosa que he escuchado. Quiero que sepas que cada día a tu lado es un regalo que valoro infinitamente.\n\nCon todo mi amor,\nDiego',
             autor: 'Diego',
             fecha_creacion: '2024-02-01T10:00:00Z',
             es_favorito: true,
@@ -79,7 +79,7 @@ const BuzonCartas: React.FC = () => {
             id: '3',
             tipo: 'nota',
             contenido: 'Hoy me sentí muy feliz cuando me llamaste 💙',
-            autor: 'Nina',
+            autor: 'Monse',
             fecha_creacion: '2024-02-15T16:20:00Z',
             es_favorito: false,
             color_nota: 'azul',
@@ -89,7 +89,7 @@ const BuzonCartas: React.FC = () => {
             id: '4',
             tipo: 'nota',
             contenido: 'Extraño tu abrazo... 🥺',
-            autor: 'Nina',
+            autor: 'Monse',
             fecha_creacion: '2024-02-20T09:15:00Z',
             es_favorito: true,
             color_nota: 'rosa',
@@ -169,7 +169,7 @@ const BuzonCartas: React.FC = () => {
     const notaData = {
       tipo: 'nota',
       contenido: newNota,
-      autor: 'Nina',
+      autor: 'Monse',
       es_favorito: false,
       color_nota: selectedColor,
       leido_por_destinatario: false,
@@ -310,7 +310,7 @@ const BuzonCartas: React.FC = () => {
             )}
             <span className="relative flex items-center gap-2">
               <StickyNote size={18} />
-              Notas de Nina
+              Notas de Monse
             </span>
           </button>
         </motion.div>
@@ -442,7 +442,7 @@ const BuzonCartas: React.FC = () => {
               exit={{ opacity: 0, x: -20 }}
               transition={{ duration: 0.3 }}
             >
-              {(user?.username === 'nina' || user?.username === 'diego') && (
+              {(user?.username === 'monse' || user?.username === 'diego') && (
                 <motion.button
                   initial={{ opacity: 0, y: -10 }}
                   animate={{ opacity: 1, y: 0 }}
@@ -479,8 +479,8 @@ const BuzonCartas: React.FC = () => {
                         <span className="text-white/40 text-xs">{nota.autor}</span>
                       </div>
 
-                      {/* NUEVO: Botones de Edición para Nina en sus notas */}
-                      {user?.username === 'nina' && (
+                      {/* NUEVO: Botones de Edición para Monse en sus notas */}
+                      {user?.username === 'monse' && (
                         <div className="flex justify-end gap-3 mt-3 border-t border-white/10 pt-2">
                           <button onClick={() => handleEditarNota(nota)} className="text-white/60 hover:text-white transition-colors flex items-center gap-1 text-xs">
                             <Edit size={12} /> Editar

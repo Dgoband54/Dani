@@ -1,5 +1,5 @@
 // =============================================================================
-// LOGIN - Página de acceso exclusivo para Diego y Nina
+// LOGIN - Página de acceso exclusivo para Diego y Monse
 // =============================================================================
 
 import React, { useState } from 'react';
@@ -133,7 +133,7 @@ const Login: React.FC = () => {
                   Exclusivo para ti 
                 </h2>
                 <p className="text-cyan-200/60 text-sm mt-3 font-sans">
-                  Acceso exclusivo para Diego y Nina
+                  Acceso exclusivo para Diego y Monse
                 </p>
               </motion.div>
 
@@ -248,7 +248,7 @@ const Login: React.FC = () => {
                 transition={{ delay: 0.9 }}
                 className="text-center text-white/30 text-xs mt-6"
               >
-                Solo Diego y Nina tienen acceso a este espacio
+                Solo Diego y Monse tienen acceso a este espacio
               </motion.p>
             </div>
           </div>
@@ -258,7 +258,7 @@ const Login: React.FC = () => {
       {/* Decoración inferior */}
       <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex items-center gap-2 text-cyan-400/40">
         <Heart size={12} fill="currentColor" />
-        <span className="font-script text-lg">Siempre emos, jamas Therian🖤</span>
+        <span className="font-script text-lg">Con mucho cariño para Monse💖</span>
         <Heart size={12} fill="currentColor" />
       </div>
     </div>

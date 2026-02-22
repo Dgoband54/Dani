@@ -1,5 +1,5 @@
 // =============================================================================
-// HERO PERSONALIZADO - Página principal después del login
+// HERO PERSONALIZADO - Página principal después del login (Monse)
 // =============================================================================
 
 import React from 'react';
@@ -9,7 +9,7 @@ import { useAuth } from '@/contexts/AuthContext';
 
 const HeroNina: React.FC = () => {
   const { user } = useAuth();
-  const isNina = user?.username === 'nina';
+  const isNina = user?.username === 'monse';
   const nombre = user?.nombre || 'Amor';
 
   // Partículas flotantes
@@ -71,7 +71,7 @@ const HeroNina: React.FC = () => {
           transition={{ duration: 0.8, delay: 0.2 }}
         >
           <span className="inline-block font-script text-3xl md:text-4xl text-cyan-300/80 mb-4">
-            {isNina ? 'Bienvenida, Mi Ninaaaaa 🖤' : `Hola, ${nombre}`}
+            {isNina ? 'Bienvenida, Monse 🖤' : `Hola, ${nombre}`}
           </span>
         </motion.div>
 
@@ -97,7 +97,7 @@ const HeroNina: React.FC = () => {
         >
           {isNina 
             ? 'Este lugar es solo para ti. Aquí encontrarás mis dedicatorias, sorpresas mensuales y cartas escritas con todo mi aprecio.'
-            : 'Bienvenido a tu espacio personal. Aquí puedes compartir canciones, cartas y sorpresas para Nina.'}
+            : 'Bienvenido a tu espacio personal. Aquí puedes compartir canciones, cartas y sorpresas para Monse.'}
         </motion.p>
 
         {/* Cards de navegación */}
